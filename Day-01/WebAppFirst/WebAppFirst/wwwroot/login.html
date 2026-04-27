@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Login Page</title>
+    <link href="cs/OurSyle.css" rel="stylesheet" />
+    <script src="js/loginScript.js"></script>
+</head>
+<body>
+
+    <div class="topPanel">
+        <h1>Our Web APP</h1>
+        <table>
+            <tr>
+                <td><a href="index.html">Home</a></td>
+                <td><a href="about.html">About</a></td>
+                <td><a href="first.html">FirstExample</a></td>
+                <td><a href="login.html">Login</a></td>
+            </tr>
+        </table>
+    </div>
+    <div class="leftPanel"><h2>Slide Show</h2></div>
+    <div class="centerPanel">
+        <h2>Login Page</h2>
+        <form>
+            <p id="msg"></p>
+            <div>
+                <label for="userName" >UserName:</label>
+                <input type="text"  id="username" name="username">
+            </div>
+            <div>
+                <label for="userPwd" >UserPwd: </label>
+                <input type="password"  id="userpwd" name="userpwd">
+            </div>
+            <button type="button"  onclick="login()">
+                Login
+            </button>
+        </form>
+    </div>
+    <div class="rightPanel"><h2>Slide Show</h2></div>
+</body>
+</html>

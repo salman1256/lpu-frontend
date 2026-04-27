@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "018ErWNtN1i7daLhqM7gqKL3oZHOE/Qref14gUoY4Og=",
+  "Source": "WebAppLocalStorage",
+  "BasePath": "_content/WebAppLocalStorage",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "WebAppLocalStorage\\wwwroot",
+      "Source": "WebAppLocalStorage",
+      "ContentRoot": "D:\\LPU\\Day-02\\WebAppLocalStorage\\WebAppLocalStorage\\wwwroot\\",
+      "BasePath": "_content/WebAppLocalStorage",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\LPU\\Day-02\\WebAppLocalStorage\\WebAppLocalStorage\\wwwroot\\index.html",
+      "SourceId": "WebAppLocalStorage",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\LPU\\Day-02\\WebAppLocalStorage\\WebAppLocalStorage\\wwwroot\\",
+      "BasePath": "_content/WebAppLocalStorage",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "D:\\LPU\\Day-02\\WebAppLocalStorage\\WebAppLocalStorage\\wwwroot\\js\\OurScript.js",
+      "SourceId": "WebAppLocalStorage",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\LPU\\Day-02\\WebAppLocalStorage\\WebAppLocalStorage\\wwwroot\\",
+      "BasePath": "_content/WebAppLocalStorage",
+      "RelativePath": "js/OurScript.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\OurScript.js"
+    }
+  ]
+}

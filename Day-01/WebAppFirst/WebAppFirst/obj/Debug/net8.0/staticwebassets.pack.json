@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\LPU\\Day-01\\WebAppFirst\\WebAppFirst\\wwwroot\\about.html",
+      "PackagePath": "staticwebassets\\about.html"
+    },
+    {
+      "Id": "D:\\LPU\\Day-01\\WebAppFirst\\WebAppFirst\\wwwroot\\cs\\OurSyle.css",
+      "PackagePath": "staticwebassets\\cs\\OurSyle.css"
+    },
+    {
+      "Id": "D:\\LPU\\Day-01\\WebAppFirst\\WebAppFirst\\wwwroot\\first.html",
+      "PackagePath": "staticwebassets\\first.html"
+    },
+    {
+      "Id": "D:\\LPU\\Day-01\\WebAppFirst\\WebAppFirst\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\LPU\\Day-01\\WebAppFirst\\WebAppFirst\\wwwroot\\js\\OurScript.js",
+      "PackagePath": "staticwebassets\\js\\OurScript.js"
+    },
+    {
+      "Id": "D:\\LPU\\Day-01\\WebAppFirst\\WebAppFirst\\wwwroot\\js\\loginScript.js",
+      "PackagePath": "staticwebassets\\js\\loginScript.js"
+    },
+    {
+      "Id": "D:\\LPU\\Day-01\\WebAppFirst\\WebAppFirst\\wwwroot\\login.html",
+      "PackagePath": "staticwebassets\\login.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WebAppFirst.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.WebAppFirst.props",
+      "PackagePath": "build\\WebAppFirst.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.WebAppFirst.props",
+      "PackagePath": "buildMultiTargeting\\WebAppFirst.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.WebAppFirst.props",
+      "PackagePath": "buildTransitive\\WebAppFirst.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

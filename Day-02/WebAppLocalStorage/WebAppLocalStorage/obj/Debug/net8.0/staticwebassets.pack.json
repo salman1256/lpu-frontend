@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\LPU\\Day-02\\WebAppLocalStorage\\WebAppLocalStorage\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\LPU\\Day-02\\WebAppLocalStorage\\WebAppLocalStorage\\wwwroot\\js\\OurScript.js",
+      "PackagePath": "staticwebassets\\js\\OurScript.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WebAppLocalStorage.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.WebAppLocalStorage.props",
+      "PackagePath": "build\\WebAppLocalStorage.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.WebAppLocalStorage.props",
+      "PackagePath": "buildMultiTargeting\\WebAppLocalStorage.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.WebAppLocalStorage.props",
+      "PackagePath": "buildTransitive\\WebAppLocalStorage.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
